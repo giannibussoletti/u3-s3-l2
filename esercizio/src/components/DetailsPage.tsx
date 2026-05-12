@@ -15,6 +15,7 @@ interface IDetailsPage {
   updated_at: Date
   featured: boolean
   launches: Launch[]
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   events: any[]
 }
 
@@ -58,8 +59,7 @@ const DetailsPage = function () {
   return (
     <Container fluid className="mt-5">
       <Row>
-        <Col xs={12} md={6}></Col>
-        <Col xs={12} md={6}>
+        <Col>
           <h3>{details.title}</h3>
           <p>{details.summary}</p>
 
